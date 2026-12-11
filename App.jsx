@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, ArrowRight, ArrowUpRight, Check, ChevronDown, Clock3,
   Heart, MapPin, Menu, Search, ShieldCheck, SlidersHorizontal, Sparkles,
